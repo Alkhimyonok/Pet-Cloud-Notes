@@ -1,4 +1,4 @@
-package com.veranikaalkhimionak.cloud_notes;
+package com.veranikaalkhimionak.cloudnotes;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
