@@ -14,5 +14,18 @@ services:
     volumes:
       - postgresdata:/var/lib/postgresql/data
 
+  mysql:
+    image: mysql:8.0.44
+    container_name: cloudnotes_mysql
+    restart: always
+    environment:
+      MYSQL_DATABASE: cloudnotes_dev
+      MYSQL_USER: myuser
+      MYSQL_PASSWORD: mypassword
+      MYSQL_ROOT_PASSWORD: rootpassword
+    ports:
+      - "3306:3306"
+
 volumes:
   postgresdata:
+  mysqldata:

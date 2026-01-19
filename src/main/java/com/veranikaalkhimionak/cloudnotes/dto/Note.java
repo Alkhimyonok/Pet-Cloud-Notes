@@ -1,4 +1,4 @@
-package com.veranikaalkhimionak.cloudnotes.domain;
+package com.veranikaalkhimionak.cloudnotes.dto;
 
 import lombok.Builder;
 import lombok.Data;
